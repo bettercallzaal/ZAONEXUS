@@ -1175,7 +1175,7 @@
   },
   {
     "title": "ZABAL Website",
-    "url": "https://zabal.art",
+    "url": "https://zabal.thezao.com",
     "category": "Community Projects",
     "subcategory": "ZABAL",
     "description": "Official ZABAL website.",
@@ -4907,8 +4907,8 @@
     "audience": "community"
   },
   {
-    "title": "ZABAL Gamez (zabalgames.com)",
-    "url": "https://zabalgames.com",
+    "title": "ZABAL Gamez (zabalgamez.com)",
+    "url": "https://zabalgamez.com",
     "category": "Community Projects",
     "subcategory": "ZABAL Gamez",
     "description": "ZABAL Gamez  -  Farcaster mini app: workshops, data streams, and a builder leaderboard.",
