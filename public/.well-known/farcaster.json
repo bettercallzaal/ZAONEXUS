@@ -1,0 +1,59 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjE5NjQwLCJ0eXBlIjoiYXV0aCIsImtleSI6IjB4Yjc5Y2RBYkY2ZjJmQjhGZWE3MEMyZTUxNUFFQzM1RTgyN2JGNzkzMiJ9",
+    "payload": "eyJkb21haW4iOiJuZXh1cy50aGV6YW8uY29tIn0",
+    "signature": "ufA6TKWo10StMXaN0A4+0lt/kWDGgZeBlY2gp7sg0xUcQnYTE6oQjC/SF5pmlDpv1KjQHcvvaey2BdaYjch9GBs="
+  },
+  "miniapp": {
+    "version": "1",
+    "name": "ZAO NEXUS",
+    "iconUrl": "https://nexus.thezao.com/icon.svg",
+    "homeUrl": "https://nexus.thezao.com",
+    "imageUrl": "https://nexus.thezao.com/embed",
+    "buttonTitle": "Open ZAO Nexus",
+    "splashImageUrl": "https://nexus.thezao.com/icon.svg",
+    "splashBackgroundColor": "#111820",
+    "subtitle": "The central hub for ZAO links",
+    "description": "Search hundreds of curated ZAO, ZABAL, and WaveWarZ links, projects, and brands.",
+    "primaryCategory": "social",
+    "tags": [
+      "zao",
+      "zabal",
+      "wavewarz",
+      "directory",
+      "music"
+    ],
+    "tagline": "All things ZAO, one place",
+    "heroImageUrl": "https://nexus.thezao.com/embed",
+    "ogTitle": "ZAO NEXUS",
+    "ogDescription": "The central hub for ZAO, ZABAL, and WaveWarZ links, projects, and brands.",
+    "ogImageUrl": "https://nexus.thezao.com/embed",
+    "webhookUrl": "https://nexus.thezao.com/api/webhook"
+  },
+  "frame": {
+    "version": "1",
+    "name": "ZAO NEXUS",
+    "iconUrl": "https://nexus.thezao.com/icon.svg",
+    "homeUrl": "https://nexus.thezao.com",
+    "imageUrl": "https://nexus.thezao.com/embed",
+    "buttonTitle": "Open ZAO Nexus",
+    "splashImageUrl": "https://nexus.thezao.com/icon.svg",
+    "splashBackgroundColor": "#111820",
+    "subtitle": "The central hub for ZAO links",
+    "description": "Search hundreds of curated ZAO, ZABAL, and WaveWarZ links, projects, and brands.",
+    "primaryCategory": "social",
+    "tags": [
+      "zao",
+      "zabal",
+      "wavewarz",
+      "directory",
+      "music"
+    ],
+    "tagline": "All things ZAO, one place",
+    "heroImageUrl": "https://nexus.thezao.com/embed",
+    "ogTitle": "ZAO NEXUS",
+    "ogDescription": "The central hub for ZAO, ZABAL, and WaveWarZ links, projects, and brands.",
+    "ogImageUrl": "https://nexus.thezao.com/embed",
+    "webhookUrl": "https://nexus.thezao.com/api/webhook"
+  }
+}

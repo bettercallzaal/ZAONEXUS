@@ -1,7 +1,7 @@
 {
   "name": "zao-nexus",
-  "version": "1.1.0",
-  "description": "A modern link directory for the ZAO community with 200+ curated resources",
+  "version": "1.4.0",
+  "description": "Canonical two-audience Nexus portal for ZAO community and ecosystem — 479 curated links across 9 categories and 44 ecosystem brands",
   "author": "BetterCallZaal",
   "repository": {
     "type": "git",
@@ -10,11 +10,17 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/validate-links.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "validate": "node scripts/validate-links.mjs",
+    "check-links": "node scripts/check-links.mjs"
   },
   "dependencies": {
+    "@farcaster/frame-node": "^0.2.0",
+    "@farcaster/miniapp-node": "^0.2.0",
+    "@farcaster/miniapp-sdk": "^0.3.0",
     "lucide-react": "^0.294.0",
     "next": "^14.0.0",
     "react": "^18.2.0",
@@ -25,6 +31,8 @@
     "@types/react": "18.3.28",
     "@types/react-dom": "^18.2.0",
     "autoprefixer": "^10.4.16",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.35",
     "postcss": "^8.4.31",
     "tailwindcss": "^3.3.5",
     "typescript": "5.9.3"
