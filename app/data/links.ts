@@ -34,6 +34,21 @@ export interface MainCategory {
   subcategories: Subcategory[];
 }
 
+export interface FeaturedProject {
+  id: string;
+  name: string;
+  tagline: string;
+  websiteUrl: string;
+  sectionId: string;
+}
+
+export const featuredProjects: FeaturedProject[] = [
+  { id: 'wavewarz', name: 'WaveWarZ', tagline: 'Live-Traded Music Battles', websiteUrl: 'https://wavewarz.com', sectionId: 'wavewarz' },
+  { id: 'fractals', name: 'ZAO Fractals', tagline: 'Community Governance', websiteUrl: 'https://thezao.com', sectionId: 'zao-fractals' },
+  { id: 'festivals', name: 'ZAO Festivals', tagline: 'Web3 Music Events', websiteUrl: 'https://zaofestivals.com', sectionId: 'zao-festivals' },
+  { id: 'zabal', name: 'ZABAL', tagline: 'Streaming & Coordination', websiteUrl: 'https://zabal.art', sectionId: 'zabal' },
+];
+
 /** Shape of a single entry in the canonical flat `links.json`. */
 export interface FlatLink {
   title: string;
